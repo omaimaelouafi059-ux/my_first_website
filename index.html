@@ -5,87 +5,148 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>TechForAll - Technology for Everyone</title>
-    <meta name="description" content="Learn technology easily and safely with TechForAll.">
-<link rel="stylesheet" href="style.css">
+    <title>TechForAll | Technology for Everyone</title>
+
+    <meta name="description"
+        content="Learn technology, programming and digital safety with TechForAll.">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- HEADER -->
     <header>
-        <h1>TechForAll</h1>
+        <nav class="navbar">
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#learn">Learn</a>
-            <a href="#security">Digital Safety</a>
-            <a href="#help">Help</a>
+            <a href="#home" class="logo">
+                Tech<span>ForAll</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#learn">Learn</a>
+                <a href="#safety">Digital Safety</a>
+                <a href="#help">Help</a>
+            </div>
+
+            <select class="language">
+                <option value="en">🇬🇧 English</option>
+                <option value="fr">🇫🇷 Français</option>
+                <option value="ar">🇲🇦 العربية</option>
+            </select>
+
         </nav>
-
-        <select id="language">
-            <option value="en">English</option>
-            <option value="fr">Français</option>
-            <option value="ar">العربية</option>
-        </select>
     </header>
 
-    <!-- HOME SECTION -->
+
+    <!-- HERO SECTION -->
     <main>
 
-        <section id="home">
-            <h2>Technology for Everyone!</h2>
+        <section class="hero" id="home">
 
-            <p>
-                Discover technology, learn new skills
-                and explore the digital world safely.
-            </p>
+            <div class="hero-content">
 
-            <a href="#learn">Start Learning</a>
+                <p class="welcome">WELCOME TO TECHFORALL</p>
+
+                <h1>
+                    Technology
+                    <span>for Everyone.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover technology, learn new skills
+                    and explore the digital world safely.
+                </p>
+
+                <a href="#learn" class="primary-btn">
+                    Start Learning →
+                </a>
+
+            </div>
+
+            <div class="hero-visual">
+                <div class="tech-circle">✦</div>
+                <div class="tech-symbol">&lt;/&gt;</div>
+            </div>
+
         </section>
+
 
         <!-- LEARNING SECTION -->
-        <section id="learn">
-            <h2>Learn Technology</h2>
+        <section class="learn-section" id="learn">
 
-            <article>
-                <h3>Computer Basics</h3>
-                <p>Learn how to use computers step by step.</p>
-            </article>
+            <div class="section-heading">
+                <p class="small-title">EXPLORE AND DISCOVER</p>
+                <h2>Learn Technology</h2>
+                <p>Start your journey into the digital world.</p>
+            </div>
 
-            <article>
-                <h3>Programming</h3>
-                <p>Discover the world of coding.</p>
-            </article>
+            <div class="cards">
+
+                <article class="card">
+                    <div class="card-icon">💻</div>
+                    <h3>Computer Basics</h3>
+                    <p>Learn how to use computers step by step.</p>
+                    <a href="#help">Explore →</a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">⌨️</div>
+                    <h3>Programming</h3>
+                    <p>Discover coding and build your first project.</p>
+                    <a href="#help">Explore →</a>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>Digital Safety</h3>
+                    <p>Learn how to protect yourself online.</p>
+                    <a href="#safety">Explore →</a>
+                </article>
+
+            </div>
 
         </section>
 
-        <!-- DIGITAL SAFETY SECTION -->
-        <section id="security">
-            <h2>Stay Safe Online</h2>
+
+        <!-- SAFETY SECTION -->
+        <section class="safety-section" id="safety">
+
+            <p class="small-title">STAY SAFE ONLINE</p>
+
+            <h2>Your Digital World, Your Responsibility.</h2>
 
             <p>
-                Learn how to protect your personal
-                information and avoid online scams.
+                Discover simple ways to protect your
+                privacy and stay safe on the internet.
             </p>
+
+            <a href="#help" class="secondary-btn">
+                Discover More →
+            </a>
+
         </section>
 
+
         <!-- HELP SECTION -->
-        <section id="help">
+        <section class="help-section" id="help">
+
             <h2>Need Help?</h2>
 
             <p>
-                Find simple solutions to everyday
-                technology problems.
+                Technology is for everyone.
+                Start learning and grow your digital skills.
             </p>
+
         </section>
 
     </main>
 
+
     <!-- FOOTER -->
     <footer>
-        <p>© 2026 TechForAll. All rights reserved.</p>
-        <p>Technology should be accessible to everyone.</p>
+        <p>© 2026 TechForAll. Technology for Everyone.</p>
     </footer>
 
 </body>
