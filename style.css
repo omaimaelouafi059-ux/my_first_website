@@ -1,4 +1,6 @@
-/* GENERAL SETTINGS */
+/* =========================
+   1. GENERAL SETTINGS
+========================= */
 
 * {
     margin: 0;
@@ -6,97 +8,331 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f7ff;
-    color: #202b46;
+    background-color: #080d1c;
+    color: #ffffff;
+    line-height: 1.6;
 }
 
-/* HEADER */
+
+/* =========================
+   2. HEADER AND NAVBAR
+========================= */
 
 header {
-    background-color: #ffffff;
+    background-color: #0b1225;
+    border-bottom: 1px solid #202c48;
     padding: 20px 8%;
+}
+
+.navbar {
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
+    gap: 20px;
 }
 
-header h1 {
-    color: #4263eb;
-    font-size: 28px;
-}
-
-/* NAVIGATION */
-
-nav a {
-    text-decoration: none;
-    color: #202b46;
-    margin: 0 12px;
+.logo {
+    font-size: 25px;
     font-weight: bold;
-}
-
-nav a:hover {
-    color: #4263eb;
-}
-
-/* HOME SECTION */
-
-#home {
-    text-align: center;
-    padding: 100px 20px;
-    background: linear-gradient(135deg, #4263eb, #8b5cf6);
     color: white;
+    text-decoration: none;
 }
 
-#home h2 {
-    font-size: 42px;
+.logo span {
+    color: #00d9ff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00d9ff;
+}
+
+.language {
+    background: #17213a;
+    color: white;
+    padding: 10px;
+    border: 1px solid #344363;
+    border-radius: 8px;
+}
+
+
+/* =========================
+   3. HERO SECTION
+========================= */
+
+.hero {
+    min-height: 520px;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    background:
+        radial-gradient(circle at 80% 40%,
+        #243b82 0%, transparent 40%),
+        linear-gradient(135deg,
+        #101a38, #10102b);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.welcome,
+.small-title {
+    color: #00d9ff;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.15;
     margin-bottom: 20px;
 }
 
-#home p {
+.hero h1 span {
+    display: block;
+    color: #00d9ff;
+}
+
+.hero-description {
+    color: #bdc8df;
     font-size: 18px;
     margin-bottom: 30px;
 }
 
-/* BUTTON */
-
-#home a {
+.primary-btn,
+.secondary-btn {
     display: inline-block;
-    background-color: white;
-    color: #4263eb;
+    background: linear-gradient(90deg,
+        #00c6ff, #7957ff);
+    color: white;
     padding: 14px 28px;
-    border-radius: 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px #00d9ff70;
+}
+
+
+/* =========================
+   4. HERO VISUAL
+========================= */
+
+.hero-visual {
+    width: 280px;
+    height: 280px;
+    border: 2px solid #00d9ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 0 40px #00d9ff50;
+}
+
+.tech-circle {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    color: #00d9ff;
+    font-size: 40px;
+}
+
+.tech-symbol {
+    font-size: 75px;
+    color: #00d9ff;
+    font-weight: bold;
+    text-shadow: 0 0 25px #00d9ff;
+}
+
+
+/* =========================
+   5. LEARNING SECTION
+========================= */
+
+.learn-section {
+    padding: 80px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2,
+.help-section h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.section-heading p:last-child {
+    color: #aab6cc;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: #111c35;
+    border: 1px solid #263958;
+    border-radius: 18px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00d9ff;
+    box-shadow: 0 0 25px #00d9ff25;
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aab6cc;
+    margin-bottom: 20px;
+}
+
+.card a {
+    color: #00d9ff;
     text-decoration: none;
     font-weight: bold;
 }
 
-/* CONTENT SECTIONS */
 
-section {
-    padding: 60px 8%;
+/* =========================
+   6. SAFETY SECTION
+========================= */
+
+.safety-section {
+    margin: 30px 10%;
+    padding: 60px 30px;
+    text-align: center;
+    border-radius: 20px;
+    background: linear-gradient(135deg,
+        #172b55, #28205c);
 }
 
-section h2 {
+.safety-section h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.safety-section p:not(.small-title) {
+    color: #bdc8df;
     margin-bottom: 25px;
-    color: #4263eb;
 }
 
-/* CARDS */
-
-article {
-    background-color: white;
-    padding: 25px;
-    margin: 15px 0;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+.secondary-btn {
+    background: transparent;
+    border: 1px solid #00d9ff;
 }
 
-/* FOOTER */
+
+/* =========================
+   7. HELP SECTION
+========================= */
+
+.help-section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.help-section p {
+    color: #bdc8df;
+}
+
+
+/* =========================
+   8. FOOTER
+========================= */
 
 footer {
-    background-color: #202b46;
-    color: white;
     text-align: center;
     padding: 25px;
+    background: #050914;
+    color: #8492ad;
+    border-top: 1px solid #202c48;
+}
+
+
+/* =========================
+   9. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-visual {
+        width: 200px;
+        height: 200px;
+    }
+
+    .tech-symbol {
+        font-size: 55px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .safety-section h2 {
+        font-size: 24px;
+    }
 }
